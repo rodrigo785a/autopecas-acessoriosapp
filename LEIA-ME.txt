@@ -1,0 +1,29 @@
+AUTO ELÉTRICA JAMARI - SITE INSTITUCIONAL
+========================================
+
+Arquivos:
+- index.html
+- sobre.html
+- politica-de-privacidade.html
+- termos-de-uso.html
+- assets/style.css
+- assets/*.webp (imagens enviadas)
+
+Como visualizar:
+1. Extraia o ZIP mantendo a estrutura de pastas.
+2. Abra index.html no navegador.
+3. Para publicar, envie todos os arquivos e a pasta assets para a hospedagem, preservando os nomes e caminhos.
+
+Tecnologias:
+- HTML5
+- CSS3
+- Bootstrap 5.3.3 via CDN
+- Bootstrap Icons via CDN
+- Google Fonts via CDN
+
+Observações importantes antes de anunciar:
+- Revise os documentos jurídicos para refletirem exatamente os tratamentos de dados e práticas comerciais reais.
+- Se instalar Google Ads/Google tag, Analytics, remarketing ou cookies não essenciais, configure consentimento/cookies e as divulgações correspondentes conforme a legislação aplicável e as regras da plataforma.
+- Confirme os dados cadastrais, telefone, e-mail e endereço antes da publicação.
+- O site não contém formulário de coleta de dados; os contatos são feitos por telefone, e-mail ou WhatsApp.
+- As imagens fornecidas foram incluídas em assets. Os textos evitam prometer estoque, preço ou serviços específicos sem confirmação.
